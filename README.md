@@ -4,6 +4,7 @@ This contains links to all the standalone repositories I use for the third gener
 
 Each is in its own repository so it's easier to (1) make copies in the future and (2) deploy these projects to Posit.cloud without needing to upload a bunch of individual files or move them around after uploading a .zip there
 
+
 ## Semester-specific customization
 
 ### Process for distributing these to students
@@ -20,6 +21,7 @@ Each is in its own repository so it's easier to (1) make copies in the future an
 - Change the author and date too
 - Make sure any links that include "f25" are updated
 - Run `quarto::quarto_render()` inside `build_data.R`
+
 
 ## Exercise repositories
 
@@ -45,3 +47,8 @@ Each is in its own repository so it's easier to (1) make copies in the future an
 - <https://github.com/andrewheiss/dataviz-projects_01-mini-project>
 - <https://github.com/andrewheiss/dataviz-projects_02-mini-project>
 - <https://github.com/andrewheiss/dataviz-projects_final-project>
+
+
+## License
+
+Everything is licensed under [Creative Commons Attribution (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
